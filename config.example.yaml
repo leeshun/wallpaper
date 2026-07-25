@@ -1,0 +1,20 @@
+deepseek:
+  api_key: sk-your-deepseek-key
+  model: deepseek-chat
+  base_url: https://api.deepseek.com/v1
+
+image_gen:
+  api_host: https://your-frw-api-host.com
+  api_key: pak-your-frw-key
+  template_id: "3487741729447088128"
+  client_user_id: user-001
+  model: flux
+  negative_prompt: "blurry, watermark, lowres, bad anatomy"
+  poll_interval_seconds: 5
+  max_poll_seconds: 300
+
+output:
+  width: 2796
+  height: 1290
+  format: png
+  directory: ./wallpapers
